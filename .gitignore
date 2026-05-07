@@ -1,0 +1,18 @@
+# Secrets & keys
+*.age
+*.key
+*.pem
+.env
+.env.*
+
+# Local overrides
+*.local
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editor
+.idea/
+*.swp
+*.swo

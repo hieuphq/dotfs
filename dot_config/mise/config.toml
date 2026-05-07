@@ -1,0 +1,28 @@
+# ==============================================================
+# mise global config — managed by chezmoi
+# Docs: https://mise.jdx.dev/configuration.html
+#
+# Add a runtime:    mise use --global node@lts
+# Install all:      mise install
+# List installed:   mise ls
+# ==============================================================
+
+[tools]
+# Uncomment or add runtimes as needed:
+# node = "lts"
+# python = "3.13"
+# go = "latest"
+# ruby = "3.3"
+# deno = "latest"
+# bun = "latest"
+
+[settings]
+experimental = false
+
+# Shell integration is activated in config.fish:
+#   mise activate fish | source
+
+# ==============================================================
+# Per-project overrides: create .mise.toml at the project root
+# Example: mise use node@20   (auto-creates .mise.toml)
+# ==============================================================

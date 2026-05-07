@@ -1,0 +1,61 @@
+[user]
+    name = {{ .name }}
+    email = {{ .email }}
+
+[core]
+    editor = vim
+    excludesFile = ~/.gitignore_global
+    autocrlf = input
+    pager = delta
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = true
+
+[push]
+    autoSetupRemote = true
+
+[fetch]
+    prune = true
+
+[rebase]
+    autoStash = true
+
+[merge]
+    conflictstyle = diff3
+
+[diff]
+    colorMoved = default
+
+# --- delta (better git diff) ---
+[delta]
+    navigate = true
+    side-by-side = false
+    line-numbers = true
+    syntax-theme = Monokai Extended
+
+[interactive]
+    diffFilter = delta --color-only
+
+# --- Aliases ---
+[alias]
+    st = status -s
+    co = checkout
+    br = branch
+    ci = commit
+    lg = log --oneline --graph --decorate --all
+    last = log -1 HEAD --stat
+    undo = reset --soft HEAD~1
+    unstage = restore --staged
+    aliases = config --get-regexp alias
+
+# --- URL shortcuts ---
+[url "git@github.com:"]
+    insteadOf = https://github.com/
+
+# --- Local overrides (not committed) ---
+# Create ~/.gitconfig.local for machine-specific settings
+[include]
+    path = ~/.gitconfig.local

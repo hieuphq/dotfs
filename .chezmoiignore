@@ -1,0 +1,19 @@
+# Local overrides — never commit
+*.local
+.gitconfig.local
+dot_config/fish/conf.d/local.fish
+
+# Secrets
+*.age
+*.key
+*.pem
+.env
+.env.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Chezmoi internals
+.chezmoidata.yaml
